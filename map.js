@@ -163,6 +163,22 @@ const broraPois = {
         ]
     }
 },
+// Marker 11: Duke of Sutherland Monument (Ben Bhraggie)
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [-4.006462, 57.981615] // Ben Bhraggie summit
+    },
+    "properties": {
+        "title": "Duke of Sutherland Monument (Ben Bhraggie)",
+        "description": "Locally known as \"The Mannie\", this towering monument atop Ben Bhraggie hill near Golspie commemorates George Leveson-Gower, the first Duke of Sutherland, erected in 1837. The monument has long been associated with his role in the Highland Clearances, and the funds for its construction were raised partly through a tax on the tenants who remained on the estate.",
+        "links": [
+            { "text": "Wikipedia Page", "url": "https://en.wikipedia.org/wiki/Ben_Bhraggie" },
+            { "text": "Historic Environment Scotland (Canmore) Record", "url": "https://canmore.org.uk/site/76116/beinn-a-bhragaidh-monument-to-first-duke-of-sutherland" }
+        ]
+    }
+},
 {
     "type": "Feature", 
     "geometry": {
