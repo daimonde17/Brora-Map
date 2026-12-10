@@ -22,7 +22,32 @@ const broraPois = {
     },
     "properties": {
         "title": "3 Market Street: Donald MacRae, Fisherman",
-        "description": "This corner of today's Market Street and Elder Street was once the site of No. 3, home of fisherman Donald MacRae. When he died on 9 December 1926, aged 73, the Northern Times remembered him as a respected local man of the old fishing generation. He stayed active to the end, travelling to Helmsdale with some of Brora's young men only weeks before. A faithful member of the Free Church, he left a widow, two sons and two daughters, and was laid to rest in Clyne New Cemetery.<br><br><em>Source: Northern Times, 16 December 1926, p.5, via Clyne Heritage Society.</em>",
+        "description": "This corner of today's Market Street and Elder Street was once the site of No. 3 Market St, as shared by Cylne Heritage Society;  
+            100 YEARS AGO – FAREWELL TO ONE OF BRORA'S OLD FISHERMEN
+
+Brora, December 1926
+
+A century ago, the Northern Times reported the death of Donald MacRae, a fisherman at 3 Market Street, Brora, describing him as a well-known and highly respected member of the community.
+
+Donald was 73-years-old and belonged to what the newspaper called "the old school of fishermen", men whose way of life was already disappearing from the village.
+
+Despite his advancing years, he remained active and took a keen interest in everything connected with his native parish.
+
+Indeed, only a few weeks before his death, Donald had been well enough to travel to Helmsdale with some of Brora's young men. It is a touching detail, suggesting that he still enjoyed the company of a younger generation.
+
+Sadly, he became unwell shortly afterwards and died peacefully on Thursday, 9th December 1926.
+
+A staunch member of the Free Church, Donald was a regular worshipper. He left a widow, two daughters and two sons.
+
+His funeral took place on Saturday at Clyne New Cemetery, with the Rev. Mr MacNaughton and the Rev. Mr Campbell of the United Free Church officiating.
+
+The obituary reminds us that Brora's fishing heritage was not simply about boats, nets and catches.
+
+It was about generations of families, traditions and individuals whose lives helped shape the community.
+
+Does anyone recognise the Macrae family of Market Street, or know more about Donald and his descendants?
+
+📜 Source: Northern Times, 16th December 1926, page 5..</em>",
         "image": "images/market_st.jpeg"
     }
 },
