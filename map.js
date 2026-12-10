@@ -10,6 +10,22 @@ const zoomLevel = 15;
 const broraPois = {
     "type": "FeatureCollection",
     "features": [
+// Marker: 3 Market Street (Donald MacRae)
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -3.849298,
+            58.009197
+        ]
+    },
+    "properties": {
+        "title": "3 Market Street: Donald MacRae, Fisherman",
+        "description": "This corner of today's Market Street and Elder Street was once the site of No. 3, home of fisherman Donald MacRae. When he died on 9 December 1926, aged 73, the Northern Times remembered him as a respected local man of the old fishing generation. He stayed active to the end, travelling to Helmsdale with some of Brora's young men only weeks before. A faithful member of the Free Church, he left a widow, two sons and two daughters, and was laid to rest in Clyne New Cemetery.<br><br><em>Source: Northern Times, 16 December 1926, p.5, via Clyne Heritage Society.</em>",
+        "image": "images/market_st.jpeg"
+    }
+},
         // Marker 1: Brewery Lower Brora
 {
     "type": "Feature",
