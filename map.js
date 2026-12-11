@@ -210,7 +210,7 @@ const broraPois = {
         "image": "images/market%20st.jpeg"
     }
 },
-// Marker 14: Winter in Brora (photo)
+// Marker 14: Red Row (photo)
 {
     "type": "Feature",
     "geometry": {
@@ -221,8 +221,8 @@ const broraPois = {
         ]
     },
     "properties": {
-        "title": "Winter in Brora",
-        "description": "Falling snow and lamplight on a row of stone cottages.<br><br><em>Photo: Dave</em>",
+        "title": "Red Row",
+        "description": "A wintery view up Red Row<br><br><em>Photo: Dave</em>",
         "image": "images/winter_cottage.jpg",
         "icon": "camera",
         "pin_color": "green"
