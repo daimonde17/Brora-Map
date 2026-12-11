@@ -209,6 +209,23 @@ const broraPois = {
         "description": "This corner of today's Market Street and Elder Street was once the site of No. 3 Market St, as shared by Clyne Heritage Society;  <br>            100 YEARS AGO – FAREWELL TO ONE OF BRORA'S OLD FISHERMEN<br><br>Brora, December 1926<br><br>A century ago, the Northern Times reported the death of Donald MacRae, a fisherman at 3 Market Street, Brora, describing him as a well-known and highly respected member of the community.<br><br>Donald was 73-years-old and belonged to what the newspaper called \"the old school of fishermen\", men whose way of life was already disappearing from the village.<br><br>Despite his advancing years, he remained active and took a keen interest in everything connected with his native parish.<br><br>Indeed, only a few weeks before his death, Donald had been well enough to travel to Helmsdale with some of Brora's young men. It is a touching detail, suggesting that he still enjoyed the company of a younger generation.<br><br>Sadly, he became unwell shortly afterwards and died peacefully on Thursday, 9th December 1926.<br><br>A staunch member of the Free Church, Donald was a regular worshipper. He left a widow, two daughters and two sons.<br><br>His funeral took place on Saturday at Clyne New Cemetery, with the Rev. Mr MacNaughton and the Rev. Mr Campbell of the United Free Church officiating.<br><br>The obituary reminds us that Brora's fishing heritage was not simply about boats, nets and catches.<br><br>It was about generations of families, traditions and individuals whose lives helped shape the community.<br><br>Does anyone recognise the Macrae family of Market Street, or know more about Donald and his descendants?<br><br>📜 Source: Northern Times, 16th December 1926, page 5..</em>",
         "image": "images/market%20st.jpeg"
     }
+},
+// Marker 14: Winter in Brora (photo)
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -3.84669,
+            58.00914
+        ]
+    },
+    "properties": {
+        "title": "Winter in Brora",
+        "description": "Falling snow and lamplight on a row of stone cottages.<br><br><em>Photo: Dave</em>",
+        "image": "images/winter_cottage.jpg",
+        "icon": "home"
+    }
 }
     ] 
 };
@@ -275,6 +292,7 @@ L.geoJSON(broraPois, {
                 return L.marker(latlng, {icon: redIcon});
             }
             const blueIcon = L.AwesomeMarkers.icon({
+                ...(feature.properties.icon && { icon: feature.properties.icon }),
                 markerColor: 'blue',
                 prefix: 'fa'
             });
