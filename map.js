@@ -368,7 +368,7 @@ L.geoJSON(broraPois, {
         let popupContent = `
             <h3>${props.title}</h3>
             ${props.description ? `<p>${props.description}</p>` : ''}
-            ${props.image ? `<img src="${props.image}" alt="${props.title}" style="width:100%; height:auto; margin-bottom: 5px;">` : ''}
+            ${props.image ? `<img src="${props.image}" alt="${props.title}" class="popup-photo" title="Tap to enlarge" style="width:100%; max-height:200px; object-fit:contain; margin-bottom:5px; cursor:zoom-in;">` : ''}
             ${linksHTML}
         `;
 
@@ -400,3 +400,29 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 });
+
+// --- TAP A PHOTO TO VIEW IT FULL SCREEN ---
+// (listens in the capture phase because Leaflet popups stop clicks from bubbling)
+document.addEventListener('click', function(e) {
+    if (!e.target.classList || !e.target.classList.contains('popup-photo')) return;
+
+    const overlay = document.createElement('div');
+    overlay.style.cssText = 'position:fixed; top:0; right:0; bottom:0; left:0; z-index:10000; background:rgba(0,0,0,0.92); display:flex; align-items:center; justify-content:center; cursor:zoom-out;';
+
+    const big = document.createElement('img');
+    big.src = e.target.src;
+    big.alt = e.target.alt;
+    big.style.cssText = 'max-width:96%; max-height:96%; object-fit:contain;';
+    overlay.appendChild(big);
+
+    function close() {
+        overlay.remove();
+        document.removeEventListener('keydown', onKey);
+    }
+    function onKey(ev) {
+        if (ev.key === 'Escape') close();
+    }
+    overlay.addEventListener('click', close);
+    document.addEventListener('keydown', onKey);
+    document.body.appendChild(overlay);
+}, true);
