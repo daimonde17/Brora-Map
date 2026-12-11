@@ -263,6 +263,24 @@ const broraPois = {
         "icon": "camera",
         "pin_color": "green"
     }
+},
+// Marker 17: The Cathie 2 (photo)
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -3.846838,
+            58.009796
+        ]
+    },
+    "properties": {
+        "title": "The Cathie 2",
+        "description": "<em>Photo: Dave</em>",
+        "image": "images/cathie_2.jpg",
+        "icon": "camera",
+        "pin_color": "green"
+    }
 }
     ] 
 };
