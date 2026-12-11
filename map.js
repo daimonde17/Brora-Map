@@ -245,6 +245,24 @@ const broraPois = {
         "icon": "camera",
         "pin_color": "green"
     }
+},
+// Marker 16: Aurora from the Harbour (photo)
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -3.849387,
+            58.011142
+        ]
+    },
+    "properties": {
+        "title": "Aurora from the Harbour",
+        "description": "<em>Photo: Dave</em>",
+        "image": "images/harbour_aurora.jpg",
+        "icon": "camera",
+        "pin_color": "green"
+    }
 }
     ] 
 };
