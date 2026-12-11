@@ -227,6 +227,24 @@ const broraPois = {
         "icon": "camera",
         "pin_color": "green"
     }
+},
+// Marker 15: Market St (photo)
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -3.847403,
+            58.008509
+        ]
+    },
+    "properties": {
+        "title": "Market St",
+        "description": "A wintery view up Market St<br><br><em>Photo: Dave</em>",
+        "image": "images/market_st.jpg",
+        "icon": "camera",
+        "pin_color": "green"
+    }
 }
     ] 
 };
