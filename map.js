@@ -224,7 +224,8 @@ const broraPois = {
         "title": "Winter in Brora",
         "description": "Falling snow and lamplight on a row of stone cottages.<br><br><em>Photo: Dave</em>",
         "image": "images/winter_cottage.jpg",
-        "icon": "home"
+        "icon": "camera",
+        "pin_color": "green"
     }
 }
     ] 
@@ -293,7 +294,7 @@ L.geoJSON(broraPois, {
             }
             const blueIcon = L.AwesomeMarkers.icon({
                 ...(feature.properties.icon && { icon: feature.properties.icon }),
-                markerColor: 'blue',
+                markerColor: feature.properties.pin_color || 'blue',
                 prefix: 'fa'
             });
             return L.marker(latlng, {icon: blueIcon});
