@@ -404,8 +404,18 @@ const overlayLayers = {
     "Points of Interest": markerGroup
 };
 
+// Optional family-history layer (massey-layer.js). Off by default; the map still works without it.
+let masseyLayer = null;
+if (typeof buildMasseyLayer === 'function') {
+    masseyLayer = buildMasseyLayer();
+    overlayLayers["Massey family (Cheshire)"] = masseyLayer;
+}
+
 // This line adds the Map Options control to the map!
 L.control.layers(baseLayers, overlayLayers).addTo(map);
+if (masseyLayer && typeof addMasseyZoomButton === 'function') {
+    addMasseyZoomButton(map, masseyLayer);
+}
 
 // --- INTRODUCTION BOX CLOSE FUNCTIONALITY ---
 document.addEventListener('DOMContentLoaded', function() {
