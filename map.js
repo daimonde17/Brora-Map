@@ -281,6 +281,35 @@ const broraPois = {
         "icon": "camera",
         "pin_color": "green"
     }
+},
+// Marker 18: The Terrace
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -3.8534,
+            58.0129
+        ]
+    },
+    "properties": {
+        "title": "The Terrace",
+        "description": "A row of ten red-brick houses, dated 1875, built by the 3rd Duke of Sutherland for his workers. They probably housed staff of the Duke's woollen mill, though this is not proven.<br><br>The bricks came from Brora's own brickworks, which the 3rd Duke reopened in 1873. A brick terrace like this is unusual in the Highlands. Look for the date stone on the south gable.",
+        "links": [
+            {
+                "text": "Highland HER record (MHG9771)",
+                "url": "https://her.highland.gov.uk/Monument/MHG9771"
+            },
+            {
+                "text": "Canmore record",
+                "url": "https://canmore.org.uk/site/6970"
+            },
+            {
+                "text": "Listed building description",
+                "url": "https://britishlistedbuildings.co.uk/200330917"
+            }
+        ]
+    }
 }
     ] 
 };
