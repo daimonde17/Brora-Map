@@ -310,6 +310,39 @@ const broraPois = {
             }
         ]
     }
+},
+// Marker 19: The Sutherland Arms Hotel
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -3.855311,
+            58.011226
+        ]
+    },
+    "properties": {
+        "title": "The Sutherland Arms Hotel",
+        "description": "Known locally as \"The SA\", this hotel on Fountain Square dates from 1818. A local history says it was built by a Mr Gordon of Embo.<br><br>In the 1870s the Ordnance Survey recorded it as a two-storey, slated hotel in good repair, owned by the Duke of Sutherland. Switch to the 25-inch map and you will see it marked \"Hotel\" on this spot.<br><br>In later years it was called the Sutherland Inn, and its downstairs bar was known as Annie's Bar. It closed in September 2025 and reopened on 18 December 2026.",
+        "links": [
+            {
+                "text": "Old photo of the hotel (Am Baile)",
+                "url": "https://www.ambaile.org.uk/asset/32175/"
+            },
+            {
+                "text": "Ordnance Survey Name Book, 1871-1875",
+                "url": "https://scotlandsplaces.gov.uk/digital-volumes/ordnance-survey-name-books/sutherland-os-name-books-1871-1875/sutherland-volume-02/44"
+            },
+            {
+                "text": "History of Brora village",
+                "url": "https://www.highlandbrora.com/history.html"
+            },
+            {
+                "text": "Northern Times: the 2026 reopening",
+                "url": "https://www.northern-times.co.uk/news/brora-s-sutherland-arms-hotel-reopens-tonight-after-months-o-452985/"
+            }
+        ]
+    }
 }
     ] 
 };
